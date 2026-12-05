@@ -1,0 +1,30 @@
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build files
+dist/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated reports
+/frontend-app/src/GRC engine.pdf
